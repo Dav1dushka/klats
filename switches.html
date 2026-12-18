@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Величко Д. М., група ПІ-251. Індивідуальна робота, 18.12.2026 -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Як обрати перемикачі для клавіатури | Клац</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;family=Unbounded:wght@600&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">До вмісту сторінки</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">Клац</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="guide container page-top">
+      <h1 class="page-title">Як обрати перемикачі</h1>
+      <p class="page-lead">Перемикач стоїть під кожною клавішею. Він відповідає за
+        звук і за відчуття під пальцями, тож починати варто саме з нього.</p>
+      <img class="guide-photo" src="images/switch-types.webp" width="1200" height="520"
+        alt="Три перемикачі поруч: із помаранчевим, коричневим і синім штоком">
+      <div class="switch-list">
+        <article class="switch">
+          <h2>Лінійні</h2>
+          <p>Рівний хід без поштовху й клацання. Найтихіші з трьох.</p>
+          <button class="key key-linear" type="button" data-sound="linear">Натиснути й послухати</button>
+          <svg class="force" viewBox="0 0 260 130" role="img" aria-label="Графік зусилля: рівномірно зростає на всьому ході">
+            <path class="force-axis" d="M28 8V104H252"/>
+            <path class="force-line" d="M28 84L252 30"/>
+            <text x="28" y="124">0</text><text x="140" y="124">2</text><text x="222" y="124">4 мм</text>
+          </svg>
+          <dl class="facts">
+            <dt>Зусилля спрацювання</dt>
+            <dd>близько 45 г</dd>
+            <dt>Кому підійдуть</dt>
+            <dd>Ігри, нічна робота, спільна кімната</dd>
+          </dl>
+        </article>
+
+        <article class="switch">
+          <h2>Тактильні</h2>
+          <p>У першій половині ходу є помітна сходинка: пальці відчувають, що клавіша спрацювала.</p>
+          <button class="key key-tactile" type="button" data-sound="tactile">Натиснути й послухати</button>
+          <svg class="force" viewBox="0 0 260 130" role="img" aria-label="Графік зусилля: горб на початку ходу, далі зростає">
+            <path class="force-axis" d="M28 8V104H252"/>
+            <path class="force-line" d="M28 84C60 74 78 40 100 40S128 72 146 68L252 28"/>
+            <text x="28" y="124">0</text><text x="140" y="124">2</text><text x="222" y="124">4 мм</text>
+          </svg>
+          <dl class="facts">
+            <dt>Зусилля спрацювання</dt>
+            <dd>близько 55 г</dd>
+            <dt>Кому підійдуть</dt>
+            <dd>Тексти й код, офіс</dd>
+          </dl>
+        </article>
+
+        <article class="switch">
+          <h2>Клацні</h2>
+          <p>Сходинка та гучне клацання на кожному натисканні. Чути всім навколо.</p>
+          <button class="key key-clicky" type="button" data-sound="clicky">Натиснути й послухати</button>
+          <svg class="force" viewBox="0 0 260 130" role="img" aria-label="Графік зусилля: різкий пік і спад у мить клацання">
+            <path class="force-axis" d="M28 8V104H252"/>
+            <path class="force-line" d="M28 84L96 30L104 76L252 26"/>
+            <text x="28" y="124">0</text><text x="140" y="124">2</text><text x="222" y="124">4 мм</text>
+          </svg>
+          <dl class="facts">
+            <dt>Зусилля спрацювання</dt>
+            <dd>близько 60 г</dd>
+            <dt>Кому підійдуть</dt>
+            <dd>Окремий кабінет і любов до друкарських машинок</dd>
+          </dl>
+        </article>
+      </div>
+      <p class="found">Звук синтезовано в браузері, він лише передає характер
+        перемикача. На графіках показано, як змінюється зусилля від початку
+        ходу до упору.</p>
+      <p class="after-list"><a href="catalog.html">Перейти до каталогу</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">Клац</h2>
+        <p>Механічні клавіатури ручного збирання. Чернігів, 2026</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Розділи</h2>
+        <ul class="footer-list">
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="switches.html">Як обрати перемикачі</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Про цей сайт</h2>
+        <p>Навчальний проєкт. Майстерня, ціни й контакти вигадані, замовлення
+          нікуди не надсилаються.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
