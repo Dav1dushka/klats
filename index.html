@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- Величко Д. М., група ПІ-251. Індивідуальна робота, 18.12.2026 -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Клац. Механічні клавіатури ручного збирання</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;family=Unbounded:wght@600&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">До вмісту сторінки</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">Клац</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="hero-label">Майстерня у Чернігові</p>
+        <h1 class="hero-title">Клавіатура, яку приємно чути</h1>
+        <p class="hero-text">Збираємо механічні клавіатури вручну: корпус,
+          перемикачі та клавіші з українською розкладкою ви обираєте самі.</p>
+        <a class="button" href="catalog.html">Обрати клавіатуру</a>
+      </div>
+      <img class="hero-photo" src="images/hero.webp" width="1400" height="652" fetchpriority="high"
+        alt="Світла механічна клавіатура з українськими літерами та помаранчевим крученим кабелем">
+    </section>
+
+    <section class="catalog container" id="catalog">
+      <h2>Три розміри на вибір</h2>
+      <div class="card-list">
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-60.webp" width="800" height="600" loading="lazy"
+            alt="Компактна світла клавіатура на 61 клавішу з помаранчевими Esc та Enter">
+          <div class="card-body">
+            <h3 class="card-title">Клац 60</h3>
+            <p class="card-text">Найменша: 61 клавіша без стрілок і цифрового блока. Легко вміщується в рюкзак.</p>
+            <p class="price">4 200 грн</p>
+            <a class="button button-quiet" href="#order" data-model="klats-60" aria-label="Замовити Клац 60">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-75.webp" width="800" height="600" loading="lazy"
+            alt="Темно-синя клавіатура з помаранчевим регулятором гучності у правому куті">
+          <div class="card-body">
+            <h3 class="card-title">Клац 75</h3>
+            <p class="card-text">Стрілки, верхній ряд F-клавіш і металевий регулятор гучності.</p>
+            <p class="price">5 900 грн</p>
+            <a class="button button-quiet" href="#order" data-model="klats-75" aria-label="Замовити Клац 75">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-87.webp" width="800" height="600" loading="lazy"
+            alt="Зелена клавіатура на 87 клавіш зі світлими літерами та жовтим Enter">
+          <div class="card-body">
+            <h3 class="card-title">Клац 87</h3>
+            <p class="card-text">Класична розкладка без цифрового блока. Для тих, хто багато працює з текстом і кодом.</p>
+            <p class="price">5 400 грн</p>
+            <a class="button button-quiet" href="#order" data-model="klats-87" aria-label="Замовити Клац 87">Замовити</a>
+          </div>
+        </article>
+      </div>
+      <p class="after-list"><a href="catalog.html">Увесь каталог: ще цифровий блок, клавіші та перемикачі</a></p>
+    </section>
+
+    <section class="workshop container">
+      <img class="workshop-photo" src="images/workshop.webp" width="1000" height="750" loading="lazy"
+        alt="Напівзібрана клавіатура: ліворуч клавіші вже стоять, праворуч видно червоні перемикачі">
+      <div>
+        <h2>Чому вручну</h2>
+        <p>Під кожною клавішею стоїть окремий перемикач. Саме він визначає, як
+          клавіатура звучить і скільки сили потрібно для натискання. Ми змащуємо
+          й перевіряємо кожен, перш ніж закрити корпус.</p>
+        <p>Не знаєте, який обрати? <a href="switches.html">Послухайте три типи
+          перемикачів</a> і порівняйте.</p>
+      </div>
+    </section>
+
+    <section class="order container" id="order">
+      <div class="order-copy">
+        <h2>Замовлення</h2>
+        <p>Залиште імʼя та телефон. Ми передзвонимо, узгодимо перемикачі й
+          кольори та назвемо дату готовності.</p>
+      </div>
+      <form class="order-form" id="order-form" action="#order" method="post">
+        <p class="field">
+          <label for="name">Ваше імʼя</label>
+          <input type="text" id="name" name="name" autocomplete="name" maxlength="60" required>
+        </p>
+        <p class="field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel"
+            placeholder="+380 00 000 00 00" pattern="[0-9+\(\) \-]{10,20}"
+            title="Номер телефону: від 10 цифр, можна з пробілами" required>
+        </p>
+        <p class="field">
+          <label for="model">Товар</label>
+          <select id="model" name="model">
+            <option value="klats-60">Клац 60</option>
+            <option value="klats-75">Клац 75</option>
+            <option value="klats-87">Клац 87</option>
+            <option value="klats-num">Клац Цифра</option>
+            <option value="keycaps">Клавіші «Полудень»</option>
+            <option value="switches">Перемикачі «Тихі»</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="method">Спосіб отримання</label>
+          <select id="method" name="method">
+            <option value="np">Нова пошта, відділення</option>
+            <option value="np-courier">Нова пошта, курʼєр</option>
+            <option value="ukrposhta">Укрпошта</option>
+            <option value="pickup">Самовивіз із майстерні</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="comment">Коментар</label>
+          <textarea id="comment" name="comment" rows="4" maxlength="500"
+            placeholder="Які перемикачі та колір клавіш вам до вподоби?"></textarea>
+        </p>
+        <div class="field">
+          <button class="button" type="submit">Надіслати замовлення</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">Клац</h2>
+        <p>Механічні клавіатури ручного збирання. Чернігів, 2026</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Розділи</h2>
+        <ul class="footer-list">
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="switches.html">Як обрати перемикачі</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Про цей сайт</h2>
+        <p>Навчальний проєкт. Майстерня, ціни й контакти вигадані, замовлення
+          нікуди не надсилаються.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

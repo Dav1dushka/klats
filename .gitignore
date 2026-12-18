@@ -1,0 +1,13 @@
+# службові файли систем
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# налаштування редакторів
+.idea/
+.vscode/
+
+# журнали, секрети, залежності
+*.log
+.env
+node_modules/
