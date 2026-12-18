@@ -25,7 +25,7 @@
 - HTML5, семантична розмітка
 - CSS: змінні, Flexbox, Grid, підхід mobile first
 - JavaScript без бібліотек, Web Audio API для звуку перемикачів
-- Шрифти Unbounded і Golos Text із Google Fonts
+- Шрифти Unbounded і Golos Text (ліцензія SIL OFL), зберігаються в проєкті
 - Зображення змодельовано й відрендерено у Blender
 
 ## Структура проєкту
@@ -38,10 +38,12 @@ klats/
 ├── delivery.html
 ├── contacts.html
 ├── css/
+│   ├── fonts.css        підключення шрифтів
 │   ├── variables.css    кольори, шрифти, відступи
 │   └── style.css        оформлення та адаптивність
 ├── js/
 │   └── main.js          форма, фільтр, звук
+├── fonts/               шрифти у форматі WOFF2
 ├── images/              зображення у форматі WebP
 ├── favicon.ico
 ├── robots.txt
