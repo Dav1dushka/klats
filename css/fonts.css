@@ -1,0 +1,35 @@
+/* Шрифти лежать у проєкті, тому сторінка не чекає на сторонній сервер */
+@font-face {
+  font-family: 'Unbounded';
+  src: url('../fonts/unbounded-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  src: url('../fonts/golos-text.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+/* Запасні шрифти з підігнаними розмірами: поки вантажиться основний,
+   текст займає стільки ж місця, і макет не зсувається */
+@font-face {
+  font-family: 'Unbounded Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Roboto Bold');
+  font-weight: 600;
+  size-adjust: 129.2%;
+  ascent-override: 77%;
+  descent-override: 19%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Golos Text Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto');
+  size-adjust: 107.1%;
+  ascent-override: 91.5%;
+  descent-override: 20.5%;
+  line-gap-override: 0%;
+}

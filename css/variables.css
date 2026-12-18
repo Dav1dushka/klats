@@ -14,8 +14,8 @@
   --switch-clicky: #2F5BD0;
 
   /* шрифти */
-  --font-title: 'Unbounded', sans-serif;
-  --font-body: 'Golos Text', sans-serif;
+  --font-title: 'Unbounded', 'Unbounded Fallback', sans-serif;
+  --font-body: 'Golos Text', 'Golos Text Fallback', sans-serif;
 
   /* шкала кеглів */
   --size-hero: 48px;
