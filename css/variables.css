@@ -1,0 +1,50 @@
+/* Дизайн-специфікація проєкту «Клац» у вигляді змінних */
+:root {
+  /* кольори */
+  --color-bg: #EEF1F6;
+  --color-text: #1C2340;
+  --color-accent: #C8370F;
+  --color-accent-dark: #8F2506;
+  --color-muted: #59617C;
+  --color-surface: #FFFFFF;
+  --color-line: #C9D1E0;
+  --color-success: #1E6B48;
+  --switch-linear: #C8370F;
+  --switch-tactile: #8A5A33;
+  --switch-clicky: #2F5BD0;
+
+  /* шрифти */
+  --font-title: 'Unbounded', sans-serif;
+  --font-body: 'Golos Text', sans-serif;
+
+  /* шкала кеглів */
+  --size-hero: 48px;
+  --size-h2: 32px;
+  --size-h3: 24px;
+  --size-lead: 18px;
+  --size-body: 16px;
+  --size-small: 14px;
+
+  /* відступи: усі кратні одному кроку */
+  --step: 8px;
+  --space-1: calc(var(--step) * 1);
+  --space-2: calc(var(--step) * 2);
+  --space-3: calc(var(--step) * 3);
+  --space-4: calc(var(--step) * 4);
+  --space-6: calc(var(--step) * 6);
+  --space-8: calc(var(--step) * 8);
+
+  /* розміри */
+  --container: 1200px;
+  --text-width: 36em;
+  --line: 1px;
+  --key-depth: 6px;
+  --key-lift: 3px;
+  --radius-key: 8px;
+  --radius-card: 16px;
+
+  /* рух */
+  --speed: 160ms;
+  --speed-key: 70ms;
+  --speed-intro: 500ms;
+}

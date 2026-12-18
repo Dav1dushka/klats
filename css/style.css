@@ -1,0 +1,640 @@
+/* ===== Початкові налаштування ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* посилання для клавіатури: видно лише у фокусі */
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: calc(var(--space-8) * -2);
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-surface);
+}
+
+.skip-link:focus {
+  top: var(--space-1);
+}
+
+/* ===== Контейнер ===== */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-2);
+}
+
+/* ===== Шапка: Flexbox, бо елементи стоять в один ряд ===== */
+.site-header {
+  background: var(--color-surface);
+  border-bottom: var(--line) solid var(--color-line);
+}
+
+.header-row {
+  display: flex;
+  flex-wrap: wrap;            /* на вузькому екрані меню переходить під логотип */
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--space-4);
+  padding-block: var(--space-1);
+}
+
+.logo {
+  color: var(--color-text);
+  font-family: var(--font-title);
+  font-size: var(--size-h3);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: inline-block;
+  padding: var(--space-1) 0;
+  color: var(--color-text);
+  border-bottom: calc(var(--line) * 2) solid transparent;
+  text-decoration: none;
+  transition: color var(--speed) ease, border-color var(--speed) ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu a[aria-current="page"] {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* ===== Банер ===== */
+.hero {
+  display: grid;
+  gap: var(--space-4);
+  align-items: center;
+  padding-block: var(--space-6);
+}
+
+.hero-label {
+  margin: 0 0 var(--space-2);
+  color: var(--color-muted);
+  font-size: var(--size-small);
+  letter-spacing: 0.08em;
+}
+
+.hero-title {
+  font-size: var(--size-h2);
+}
+
+.hero-text {
+  max-width: var(--text-width);
+  margin: var(--space-3) 0 var(--space-4);
+  font-size: var(--size-lead);
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+}
+
+/* ===== Кнопка у вигляді клавіші ===== */
+.button {
+  display: inline-block;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-accent);
+  color: var(--color-surface);
+  border: 0;
+  border-radius: var(--radius-key);
+  box-shadow: 0 var(--key-depth) 0 var(--color-accent-dark);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--speed) ease, box-shadow var(--speed) ease;
+}
+
+.button:hover {
+  transform: translateY(calc(var(--key-lift) * -1));
+  box-shadow: 0 calc(var(--key-depth) + var(--key-lift)) 0 var(--color-accent-dark);
+}
+
+/* клавіша «натискається» до упору */
+.button:active {
+  transform: translateY(var(--key-depth));
+  box-shadow: 0 0 0 var(--color-accent-dark);
+}
+
+/* світла клавіша для дій у картках, щоб головний акцент лишався один */
+.button-quiet {
+  background: var(--color-bg);
+  color: var(--color-text);
+  box-shadow: 0 var(--key-depth) 0 var(--color-line);
+}
+
+.button-quiet:hover {
+  box-shadow: 0 calc(var(--key-depth) + var(--key-lift)) 0 var(--color-line);
+}
+
+a:focus-visible,
+.button:focus-visible {
+  outline: calc(var(--line) * 3) solid var(--color-text);
+  outline-offset: calc(var(--line) * 3);
+}
+
+/* ===== Розділи ===== */
+.catalog,
+.order {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.catalog h2:not(.card-title),
+.order h2 {
+  margin-bottom: var(--space-3);
+  font-size: var(--size-h3);
+}
+
+/* ===== Каталог: Grid, бо картки стоять рядами й колонками ===== */
+.card-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+
+.card-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-3);
+}
+
+.card-title {
+  font-size: var(--size-h3);
+}
+
+.card-text {
+  margin: var(--space-1) 0 var(--space-2);
+  color: var(--color-muted);
+}
+
+.price {
+  margin: auto 0 var(--space-2);   /* auto притискає ціну й кнопку донизу */
+  color: var(--color-accent);
+  font-size: var(--size-h3);
+  font-weight: 600;
+}
+
+/* ===== Таблиця доставки ===== */
+.delivery-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+
+.delivery-table caption {
+  padding-bottom: var(--space-1);
+  color: var(--color-muted);
+  font-size: var(--size-small);
+  text-align: left;
+}
+
+.delivery-table th,
+.delivery-table td {
+  padding: var(--space-2) var(--space-1);   /* вужчі поля, щоб таблиця вмістилась у 375 px */
+  border-bottom: var(--line) solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.delivery-table tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ===== Форма ===== */
+.order {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.order-copy p {
+  max-width: var(--text-width);
+  margin: 0;
+}
+
+.order-form {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+
+.field {
+  margin: 0;
+}
+
+.field label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  min-height: calc(var(--step) * 6);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: var(--line) solid var(--color-muted);
+  border-radius: var(--radius-key);
+  font: inherit;
+}
+
+.field ::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+.field :focus-visible {
+  outline: calc(var(--line) * 3) solid var(--color-accent);
+  outline-offset: var(--line);
+}
+
+/* ===== Підвал ===== */
+.site-footer {
+  padding-block: var(--space-6);
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.footer-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.footer-title {
+  margin-bottom: var(--space-1);
+  font-size: var(--size-lead);
+}
+
+.footer-grid p,
+.footer-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer a {
+  display: inline-block;
+  padding-block: calc(var(--line) * 2);
+  color: inherit;
+}
+
+.site-footer a:focus-visible {
+  outline-color: var(--color-surface);
+}
+
+/* ===== Внутрішні сторінки ===== */
+.page-top {
+  padding-block: var(--space-6);
+}
+
+.page-title {
+  font-size: var(--size-h2);
+}
+
+.page-lead {
+  max-width: var(--text-width);
+  margin: var(--space-2) 0 var(--space-4);
+  font-size: var(--size-lead);
+}
+
+.after-list {
+  margin: var(--space-4) 0 0;
+  font-weight: 600;
+}
+
+.found {
+  max-width: var(--text-width);
+  margin: 0 0 var(--space-3);
+  color: var(--color-muted);
+}
+
+.card[hidden] {
+  display: none;
+}
+
+/* ===== Клавіші-перемикачі: фільтр каталогу та звук ===== */
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.key {
+  padding: var(--space-1) var(--space-2);
+  min-height: calc(var(--step) * 6);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 0;
+  border-radius: var(--radius-key);
+  box-shadow: 0 var(--key-depth) 0 var(--color-line);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--speed-key) ease-out, box-shadow var(--speed-key) ease-out;
+}
+
+/* обрана клавіша лишається натиснутою */
+.key:active,
+.key[aria-pressed="true"] {
+  transform: translateY(var(--key-depth));
+  box-shadow: 0 0 0 var(--color-line);
+}
+
+.key[aria-pressed="true"] {
+  background: var(--color-text);
+  color: var(--color-surface);
+}
+
+.key:focus-visible {
+  outline: calc(var(--line) * 3) solid var(--color-accent);
+  outline-offset: calc(var(--line) * 3);
+}
+
+/* ===== Гід із перемикачів ===== */
+.guide-photo,
+.workshop-photo {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-card);
+}
+
+.switch-list {
+  display: grid;
+  gap: var(--space-6) var(--space-4);
+  margin: var(--space-4) 0;
+}
+
+.switch h2,
+.notes h2 {
+  font-size: var(--size-h3);
+}
+
+.switch p,
+.notes p {
+  margin: var(--space-1) 0 var(--space-2);
+}
+
+.key-linear {
+  box-shadow: 0 var(--key-depth) 0 var(--switch-linear);
+}
+
+.key-tactile {
+  box-shadow: 0 var(--key-depth) 0 var(--switch-tactile);
+}
+
+.key-clicky {
+  box-shadow: 0 var(--key-depth) 0 var(--switch-clicky);
+}
+
+.force {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: var(--space-4) 0 var(--space-2);
+  fill: var(--color-muted);
+  font-size: 12px;
+}
+
+.force path {
+  fill: none;
+}
+
+.force-axis {
+  stroke: var(--color-muted);
+}
+
+.force-line {
+  stroke: var(--color-text);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.facts {
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.facts dd {
+  margin: 0 0 var(--space-2);
+}
+
+/* ===== Майстерня, контакти, умови ===== */
+.workshop,
+.contacts {
+  display: grid;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.workshop {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.workshop h2 {
+  font-size: var(--size-h3);
+}
+
+.workshop p {
+  max-width: var(--text-width);
+}
+
+.contact-facts dd {
+  font-size: var(--size-lead);
+}
+
+.notes {
+  display: grid;
+  gap: var(--space-3) var(--space-4);
+  margin-top: var(--space-6);
+}
+
+/* ===== Результат надсилання форми ===== */
+.form-status {
+  margin: var(--space-3) 0 0;
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+/* ===== Планшет: від 768 px ===== */
+@media (min-width: 768px) {
+  .container {
+    padding-inline: var(--space-3);
+  }
+
+  .hero-title {
+    font-size: var(--size-hero);
+  }
+
+  .page-title {
+    font-size: var(--size-hero);
+  }
+
+  .catalog h2:not(.card-title),
+  .workshop h2,
+  .order h2 {
+    font-size: var(--size-h2);
+  }
+
+  .switch-list,
+  .notes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .delivery-table th,
+  .delivery-table td {
+    padding: var(--space-2);
+  }
+
+  .order-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .field:nth-last-child(-n + 2) {
+    grid-column: 1 / -1;       /* коментар і кнопка на всю ширину */
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===== Монітор: від 1100 px ===== */
+@media (min-width: 1100px) {
+  .hero {
+    grid-template-columns: 5fr 7fr;
+  }
+
+  .workshop,
+  .contacts {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .order {
+    grid-template-columns: 4fr 8fr;
+    gap: var(--space-4);
+  }
+}
+
+/* ===== Поява блоків банера ===== */
+@keyframes key-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-2));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-copy > * {
+  animation: key-in var(--speed-intro) ease-out backwards;
+}
+
+.hero-copy > :nth-child(2) {
+  animation-delay: 100ms;
+}
+
+.hero-copy > :nth-child(3) {
+  animation-delay: 200ms;
+}
+
+.hero-copy > :nth-child(4) {
+  animation-delay: 300ms;
+}
+
+/* ===== Для тих, хто вимкнув анімації в системі ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
