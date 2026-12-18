@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Величко Д. М., група ПІ-251. Індивідуальна робота, 18.12.2026 -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог клавіатур, клавіш і перемикачів | Клац</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;family=Unbounded:wght@600&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">До вмісту сторінки</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">Клац</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="catalog container page-top">
+      <h1 class="page-title">Каталог</h1>
+      <p class="page-lead">Чотири корпуси, набір клавіш і перемикачі. Усе можна
+        поєднувати між собою.</p>
+      <div class="filter" role="group" aria-label="Показати товари">
+        <button class="key" type="button" data-filter="all" aria-pressed="true">Усі</button>
+        <button class="key" type="button" data-filter="keyboard" aria-pressed="false">Клавіатури</button>
+        <button class="key" type="button" data-filter="parts" aria-pressed="false">Деталі</button>
+      </div>
+      <p class="found" id="found" role="status">Показано товарів: 6</p>
+      <div class="card-list">
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-60.webp" width="800" height="600" loading="lazy"
+            alt="Компактна світла клавіатура на 61 клавішу з помаранчевими Esc та Enter">
+          <div class="card-body">
+            <h2 class="card-title">Клац 60</h2>
+            <p class="card-text">Найменша: 61 клавіша без стрілок і цифрового блока. Легко вміщується в рюкзак.</p>
+            <p class="price">4 200 грн</p>
+            <a class="button button-quiet" href="index.html?model=klats-60#order" data-model="klats-60" aria-label="Замовити Клац 60">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-75.webp" width="800" height="600" loading="lazy"
+            alt="Темно-синя клавіатура з помаранчевим регулятором гучності у правому куті">
+          <div class="card-body">
+            <h2 class="card-title">Клац 75</h2>
+            <p class="card-text">Стрілки, верхній ряд F-клавіш і металевий регулятор гучності.</p>
+            <p class="price">5 900 грн</p>
+            <a class="button button-quiet" href="index.html?model=klats-75#order" data-model="klats-75" aria-label="Замовити Клац 75">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-87.webp" width="800" height="600" loading="lazy"
+            alt="Зелена клавіатура на 87 клавіш зі світлими літерами та жовтим Enter">
+          <div class="card-body">
+            <h2 class="card-title">Клац 87</h2>
+            <p class="card-text">Класична розкладка без цифрового блока. Для тих, хто багато працює з текстом і кодом.</p>
+            <p class="price">5 400 грн</p>
+            <a class="button button-quiet" href="index.html?model=klats-87#order" data-model="klats-87" aria-label="Замовити Клац 87">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="keyboard">
+          <img class="card-photo" src="images/klats-num.webp" width="800" height="600" loading="lazy"
+            alt="Помаранчевий цифровий блок на 17 клавіш">
+          <div class="card-body">
+            <h2 class="card-title">Клац Цифра</h2>
+            <p class="card-text">Окремий цифровий блок на 17 клавіш. Ставиться з будь-якого боку.</p>
+            <p class="price">1 800 грн</p>
+            <a class="button button-quiet" href="index.html?model=klats-num#order" data-model="klats-num" aria-label="Замовити Клац Цифра">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="parts">
+          <img class="card-photo" src="images/keycaps.webp" width="800" height="600" loading="lazy"
+            alt="Різнобарвні клавіші з українськими літерами, розкладені на столі">
+          <div class="card-body">
+            <h2 class="card-title">Клавіші «Полудень»</h2>
+            <p class="card-text">Набір різнобарвних клавіш із матового пластику з українськими літерами.</p>
+            <p class="price">1 650 грн</p>
+            <a class="button button-quiet" href="index.html?model=keycaps#order" data-model="keycaps" aria-label="Замовити Клавіші «Полудень»">Замовити</a>
+          </div>
+        </article>
+
+        <article class="card" data-kind="parts">
+          <img class="card-photo" src="images/switches.webp" width="800" height="600" loading="lazy"
+            alt="Десять механічних перемикачів із фіолетовими штоками">
+          <div class="card-body">
+            <h2 class="card-title">Перемикачі «Тихі»</h2>
+            <p class="card-text">70 лінійних перемикачів із мʼяким ходом для нічної роботи.</p>
+            <p class="price">950 грн</p>
+            <a class="button button-quiet" href="index.html?model=switches#order" data-model="switches" aria-label="Замовити Перемикачі «Тихі»">Замовити</a>
+          </div>
+        </article>
+      </div>
+      <p class="after-list"><a href="switches.html">Як обрати перемикачі</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">Клац</h2>
+        <p>Механічні клавіатури ручного збирання. Чернігів, 2026</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Розділи</h2>
+        <ul class="footer-list">
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="switches.html">Як обрати перемикачі</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Про цей сайт</h2>
+        <p>Навчальний проєкт. Майстерня, ціни й контакти вигадані, замовлення
+          нікуди не надсилаються.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
