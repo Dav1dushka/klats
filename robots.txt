@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dav1dushka.github.io/klats/sitemap.xml
